@@ -1368,6 +1368,7 @@ exclude-newer = "4 days"
 
 [tool.uv.exclude-newer-package]
 # Automatically generated exclude-newer-package entries (update_airflow_pyproject_toml.py)
+requests = false
 apache-airflow = false
 apache-airflow-breeze = false
 apache-airflow-core = false
